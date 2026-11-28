@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>9c38c80c-47a7-4ab6-ab77-885bc7b1f3f2</ProjectGuid>
+    <ProjectGuid>{9C38C80C-47A7-4AB6-AB77-885BC7B1F3F2}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>jHcLib</RootNamespace>
@@ -31,24 +31,29 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="System"/>
-    
-    <Reference Include="System.Core"/>
-    <Reference Include="System.Xml.Linq"/>
-    <Reference Include="System.Data.DataSetExtensions"/>
-    
-    
-    <Reference Include="Microsoft.CSharp"/>
-    
-    <Reference Include="System.Data"/>
-    
-    <Reference Include="System.Net.Http"/>
-    
-    <Reference Include="System.Xml"/>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Class1.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="XML\AthleteData\Athlete.cs" />
+    <Compile Include="XML\AthleteData\AthleteCollection.cs" />
+    <Compile Include="XML\AthleteData\AthleteDataAppearances.cs" />
+    <Compile Include="XML\AthleteData\AthleteDataNumber.cs" />
+    <Compile Include="XML\AthleteData\AthleteDataNumbers.cs" />
+    <Compile Include="XML\AthleteData\AthleteDataRunningNumbers.cs" />
+    <Compile Include="XML\AthleteData\AthleteDataTime.cs" />
+    <Compile Include="XML\AthleteData\AthleteDataTimes.cs" />
+    <Compile Include="XML\AthleteData\AthleteDetailsRoot.cs" />
+    <Compile Include="XML\AthleteData\AthleteList.cs" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
- </Project>
+</Project>
