@@ -79,6 +79,12 @@
     <Compile Include="XML\EventsData\EventDetailsRoot.cs" />
     <Compile Include="XML\ResultsTable\ResultsTableRoot.cs" />
     <Compile Include="XML\ResultsTable\Row.cs" />
+    <Compile Include="XML\SummaryData\FastestBoysRoot.cs" />
+    <Compile Include="XML\SummaryData\FastestGirlsRoot.cs" />
+    <Compile Include="XML\SummaryData\FastestRunnersRoot.cs" />
+    <Compile Include="XML\SummaryData\FastestTime.cs" />
+    <Compile Include="XML\SummaryData\FastestTimes.cs" />
+    <Compile Include="XML\SummaryData\SummaryDataRoot.cs" />
   </ItemGroup>
   <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
