@@ -44,6 +44,17 @@
     <Compile Include="Class1.cs" />
     <Compile Include="Enums\SexType.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="XML\AthleteDataSeason\AtlSeaRoot.cs" />
+    <Compile Include="XML\AthleteDataSeason\Entrant.cs" />
+    <Compile Include="XML\AthleteDataSeason\EntrantTime.cs" />
+    <Compile Include="XML\AthleteDataSeason\EntrantTimes.cs" />
+    <Compile Include="XML\AthleteDataSeason\EntrantTimesRoot.cs" />
+    <Compile Include="XML\AthleteDataSeason\MobTrophyPoint.cs" />
+    <Compile Include="XML\AthleteDataSeason\MobTrophyPoints.cs" />
+    <Compile Include="XML\AthleteDataSeason\MobTrophyPointsRoot.cs" />
+    <Compile Include="XML\AthleteDataSeason\TeamTrophyPoint.cs" />
+    <Compile Include="XML\AthleteDataSeason\TeamTrophyPoints.cs" />
+    <Compile Include="XML\AthleteDataSeason\TeamTrophyPointsRoot.cs" />
     <Compile Include="XML\AthleteData\Athlete.cs" />
     <Compile Include="XML\AthleteData\AthleteCollection.cs" />
     <Compile Include="XML\AthleteData\AthleteDataAppearances.cs" />
