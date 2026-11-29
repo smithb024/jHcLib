@@ -65,6 +65,7 @@
     <Compile Include="XML\AthleteData\AthleteDataTimes.cs" />
     <Compile Include="XML\AthleteData\AthleteDetailsRoot.cs" />
     <Compile Include="XML\AthleteData\AthleteList.cs" />
+    <Compile Include="XML\ClubData\ClubDetailsRoot.cs" />
   </ItemGroup>
   <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
