@@ -31,6 +31,9 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="NynaeveLib">
+      <HintPath>..\NynaeveLib.dll</HintPath>
+    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
@@ -42,6 +45,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Enums\SexType.cs" />
+    <Compile Include="Interfaces\IJHcLogger.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="XML\AthleteDataSeason\AtlSeaRoot.cs" />
     <Compile Include="XML\AthleteDataSeason\Entrant.cs" />
@@ -78,6 +82,7 @@
     <Compile Include="XML\EventsData\EventDetailsRoot.cs" />
     <Compile Include="XML\ResultsTable\ResultsTableRoot.cs" />
     <Compile Include="XML\ResultsTable\Row.cs" />
+    <Compile Include="XML\Serialise.cs" />
     <Compile Include="XML\SummaryData\FastestBoysRoot.cs" />
     <Compile Include="XML\SummaryData\FastestGirlsRoot.cs" />
     <Compile Include="XML\SummaryData\FastestRunnersRoot.cs" />
