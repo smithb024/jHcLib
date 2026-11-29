@@ -1,7 +1,7 @@
 ﻿namespace jHcLib.XML.AthleteData
 {
     using System.Xml.Serialization;
-    using CommonLib.Enumerations;
+    using jHcLib.Enums;
 
     /// <summary>
     /// Simple row object which represents a single row in the results table XML file.
