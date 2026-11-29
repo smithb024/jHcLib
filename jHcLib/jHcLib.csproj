@@ -76,6 +76,7 @@
     <Compile Include="XML\ClubSeasonData\TeamTrophyPoint.cs" />
     <Compile Include="XML\ClubSeasonData\TeamTrophyPoints.cs" />
     <Compile Include="XML\ClubSeasonData\TeamTrophyPointsRoot.cs" />
+    <Compile Include="XML\EventsData\EventDetailsRoot.cs" />
   </ItemGroup>
   <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
