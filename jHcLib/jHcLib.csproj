@@ -66,6 +66,16 @@
     <Compile Include="XML\AthleteData\AthleteDetailsRoot.cs" />
     <Compile Include="XML\AthleteData\AthleteList.cs" />
     <Compile Include="XML\ClubData\ClubDetailsRoot.cs" />
+    <Compile Include="XML\ClubSeasonData\CbSeaRoot.cs" />
+    <Compile Include="XML\ClubSeasonData\Club.cs" />
+    <Compile Include="XML\ClubSeasonData\MobTrophyPoint.cs" />
+    <Compile Include="XML\ClubSeasonData\MobTrophyPoints.cs" />
+    <Compile Include="XML\ClubSeasonData\MobTrophyPointsRoot.cs" />
+    <Compile Include="XML\ClubSeasonData\TeamTrophyEvent.cs" />
+    <Compile Include="XML\ClubSeasonData\TeamTrophyEventsRoot.cs" />
+    <Compile Include="XML\ClubSeasonData\TeamTrophyPoint.cs" />
+    <Compile Include="XML\ClubSeasonData\TeamTrophyPoints.cs" />
+    <Compile Include="XML\ClubSeasonData\TeamTrophyPointsRoot.cs" />
   </ItemGroup>
   <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
