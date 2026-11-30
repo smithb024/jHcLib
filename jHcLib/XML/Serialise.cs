@@ -208,7 +208,7 @@
         /// Serialise the summary data.
         /// </summary>
         /// <param name="fileName">Name of the file to serialise to</param>
-        /// <param name="athleteDetailsRoot">The summary data root object.</param>
+        /// <param name="dataRoot">The data root object.</param>
         /// <param name="logger">The program logger</param>
         /// <param name="jobName">
         /// The name of the job, this will be included in any log output.

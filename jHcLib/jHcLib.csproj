@@ -82,6 +82,7 @@
     <Compile Include="XML\EventsData\EventDetailsRoot.cs" />
     <Compile Include="XML\ResultsTable\ResultsTableRoot.cs" />
     <Compile Include="XML\ResultsTable\Row.cs" />
+    <Compile Include="XML\Deserialise.cs" />
     <Compile Include="XML\Serialise.cs" />
     <Compile Include="XML\SummaryData\FastestBoysRoot.cs" />
     <Compile Include="XML\SummaryData\FastestGirlsRoot.cs" />
