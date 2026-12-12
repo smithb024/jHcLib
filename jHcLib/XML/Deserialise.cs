@@ -1,13 +1,6 @@
 ﻿namespace jHcLib.XML
 {
     using jHcLib.Interfaces;
-    using jHcLib.XML.AthleteData;
-    using jHcLib.XML.AthleteDataSeason;
-    using jHcLib.XML.ClubData;
-    using jHcLib.XML.ClubSeasonData;
-    using jHcLib.XML.EventsData;
-    using jHcLib.XML.ResultsTable;
-    using jHcLib.XML.SummaryData;
     using NynaeveLib.XML;
 
     /// <summary>
